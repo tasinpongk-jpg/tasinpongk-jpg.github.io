@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>companydb — a personal SET data tool</title>
+  <meta name="description" content="A personal tool that archives public company disclosure data from the Stock Exchange of Thailand into the owner's own Google Drive.">
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --muted: #5b6470;
+      --rule: #e2e6ea;
+      --accent: #0b57d0;
+      --bg: #ffffff;
+      --panel: #f7f9fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .35rem; letter-spacing: -.01em; }
+    h2 { font-size: 1.15rem; margin: 2.5rem 0 .6rem; letter-spacing: -.005em; }
+    .sub { color: var(--muted); margin: 0 0 2rem; font-size: 1.02rem; }
+    p, li { font-size: 1rem; }
+    .tag {
+      display: inline-block; font-size: .78rem; letter-spacing: .06em;
+      text-transform: uppercase; color: var(--accent);
+      border: 1px solid var(--rule); border-radius: 999px;
+      padding: .18rem .7rem; margin-bottom: 1.1rem; background: var(--panel);
+    }
+    ul { padding-left: 1.2rem; }
+    li { margin: .4rem 0; }
+    .panel {
+      background: var(--panel); border: 1px solid var(--rule);
+      border-radius: 10px; padding: 1.1rem 1.25rem; margin: 1.4rem 0;
+    }
+    .panel h3 { margin: 0 0 .5rem; font-size: 1rem; }
+    footer {
+      margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--rule);
+      color: var(--muted); font-size: .92rem;
+    }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .9em; background: var(--panel); padding: .1em .35em;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <span class="tag">Personal tool</span>
+    <h1>companydb</h1>
+    <p class="sub">
+      A small personal tool that archives public company-disclosure data from
+      the Stock Exchange of Thailand into its owner's own Google Drive.
+    </p>
+
+    <p>
+      This page exists for one reason: to host the privacy policy and the
+      ownership-verification file that Google's OAuth consent screen asks for
+      when an app is moved out of <em>Testing</em> mode and into
+      <em>Production</em>. There is no service here, no account, no sign-up,
+      and nothing to try.
+    </p>
+
+    <h2>What the tool does</h2>
+    <ul>
+      <li>
+        Downloads <strong>public</strong> JSON and document files published by
+        the Stock Exchange of Thailand (company profiles, board and
+        shareholder information, corporate actions, and financial-statement
+        filings).
+      </li>
+      <li>
+        Writes those files, unmodified, into a folder in the owner's
+        <strong>own</strong> Google Drive, so they are archived and can be
+        diffed over time.
+      </li>
+      <li>
+        Verifies what it wrote by comparing file sizes and checksums against
+        what it downloaded.
+      </li>
+    </ul>
+
+    <h2>What the tool does not do</h2>
+    <ul>
+      <li>It does not read, copy, modify, or share anyone else's Drive.</li>
+      <li>It does not read, copy, modify, or share anyone else's files.</li>
+      <li>It does not publish, redistribute, or license any downloaded data.</li>
+      <li>It does not collect analytics, telemetry, or any user data.</li>
+      <li>It does not run for any other user. It runs for exactly one person:
+        the account that created it.</li>
+    </ul>
+
+    <div class="panel">
+      <h3>Access is limited to the owner's own Drive</h3>
+      <p style="margin:0">
+        The app's Google OAuth credential is used solely to write into, and
+        read back from, the owner's own Google Drive. It is a personal
+        automation tool. No data from the owner's Drive is ever sent to any
+        third party, and the app has no server of its own — the credential
+        and the data live on the owner's own machine and in the owner's own
+        Google account.
+      </p>
+    </div>
+
+    <h2>Data sources</h2>
+    <p>
+      All data originates from publicly available disclosures on
+      <code>www.set.or.th</code> (the Stock Exchange of Thailand's website),
+      and from the SEC of Thailand. The underlying information belongs to the
+      issuers and to those public bodies; the tool only makes a private copy
+      for the owner's own use.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this tool can be raised through the GitHub repository
+      that hosts this page.
+    </p>
+
+    <footer>
+      <p style="margin:0">
+        Last updated: 2026-10-31 · This is a personal project, not a
+        commercial product.
+      </p>
+    </footer>
+
+  </div>
+</body>
+</html>

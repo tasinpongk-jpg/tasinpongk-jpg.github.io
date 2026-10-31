@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — companydb</title>
+  <meta name="description" content="Privacy policy for companydb, a personal tool that archives public Thai company disclosure data into its owner's own Google Drive.">
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --muted: #5b6470;
+      --rule: #e2e6ea;
+      --accent: #0b57d0;
+      --bg: #ffffff;
+      --panel: #f7f9fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .35rem; letter-spacing: -.01em; }
+    h2 { font-size: 1.15rem; margin: 2.4rem 0 .6rem; letter-spacing: -.005em; }
+    .sub { color: var(--muted); margin: 0 0 2rem; font-size: 1.02rem; }
+    p, li { font-size: 1rem; }
+    .tag {
+      display: inline-block; font-size: .78rem; letter-spacing: .06em;
+      text-transform: uppercase; color: var(--accent);
+      border: 1px solid var(--rule); border-radius: 999px;
+      padding: .18rem .7rem; margin-bottom: 1.1rem; background: var(--panel);
+    }
+    ul { padding-left: 1.2rem; }
+    li { margin: .4rem 0; }
+    .panel {
+      background: var(--panel); border: 1px solid var(--rule);
+      border-radius: 10px; padding: 1.1rem 1.25rem; margin: 1.4rem 0;
+    }
+    .panel h3 { margin: 0 0 .5rem; font-size: 1rem; }
+    footer {
+      margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--rule);
+      color: var(--muted); font-size: .92rem;
+    }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .9em; background: var(--panel); padding: .1em .35em;
+      border-radius: 4px;
+    }
+    table { border-collapse: collapse; width: 100%; margin: .8rem 0; font-size: .95rem; }
+    th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; font-size: .85rem; letter-spacing: .03em; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <span class="tag">Privacy Policy</span>
+    <h1>companydb</h1>
+    <p class="sub">
+      Effective 2026-10-31 · A personal tool for archiving public Thai
+      company-disclosure data.
+    </p>
+
+    <h2>1. Summary</h2>
+    <p>
+      <strong>companydb does not collect, transmit, or sell any personal
+      data.</strong> It runs on its owner's own computer and writes only into
+      its owner's own Google Drive. There is no company behind it, no
+      user base, and no server that receives anything.
+    </p>
+
+    <h2>2. Who runs it</h2>
+    <p>
+      This is a single-user, personal automation tool. The same person
+      operates the tool and owns the Drive account it writes to. There are
+      no other users, and the tool is not offered to anyone else.
+    </p>
+
+    <h2>3. What the tool accesses</h2>
+    <table>
+      <tr>
+        <th>Resource</th>
+        <th>Why</th>
+        <th>Scope</th>
+      </tr>
+      <tr>
+        <td>Google Drive</td>
+        <td>To write archived disclosure files, and to read them back for
+            checksum verification.</td>
+        <td>The owner's own Drive only. No other user's Drive is accessed.</td>
+      </tr>
+      <tr>
+        <td>www.set.or.th</td>
+        <td>To download public company profiles, board and shareholder
+            information, corporate actions, and financial-statement
+            filings.</td>
+        <td>Public, anonymous HTTP GET requests only. No sign-in, no
+            account, no cookies identifying the user.</td>
+      </tr>
+      <tr>
+        <td>SEC of Thailand (sec.or.th)</td>
+        <td>To download public financial-statement documents.</td>
+        <td>Public, anonymous HTTP GET requests only.</td>
+      </tr>
+      <tr>
+        <td>GitHub (repository, Actions)</td>
+        <td>To run the scheduled fetch and to store the tool's own source
+            code and state.</td>
+        <td>Public source code; private repository for the tool's
+            configuration.</td>
+      </tr>
+    </table>
+
+    <h2>4. What the tool stores</h2>
+    <ul>
+      <li>
+        <strong>Archived public data</strong> in the owner's Google Drive —
+        unmodified copies of publicly disclosed documents.
+      </li>
+      <li>
+        <strong>Operational state</strong> (job status, file checksums, a
+        retry queue) in the tool's own repository and Drive folder.
+      </li>
+      <li>
+        <strong>An OAuth refresh token</strong> for Google Drive, stored as a
+        GitHub Actions secret. It is never written to source code, never
+        logged, and never printed.
+      </li>
+    </ul>
+
+    <div class="panel">
+      <h3>No data leaves the owner's own accounts</h3>
+      <p style="margin:0">
+        Files downloaded from the Stock Exchange of Thailand are written
+        straight into the owner's own Google Drive. They are not sent to any
+        third party, and they are not used to build any shared or commercial
+        dataset. The underlying disclosures remain the property of the
+        issuers and the public bodies that publish them; the tool makes a
+        private copy for personal use and does not redistribute it.
+      </p>
+    </div>
+
+    <h2>5. Analytics and tracking</h2>
+    <p>
+      None. The tool has no analytics, no telemetry, no advertising, no
+      cookies of its own, and no third-party scripts. This web page — the
+      only page this project publishes — contains no JavaScript and no
+      tracking.
+    </p>
+
+    <h2>6. Access by others</h2>
+    <p>
+      The tool does not provide access to the owner's Drive to anyone else.
+      The OAuth credential is personal and is scoped to the owner's own
+      account. Should the tool ever need a credential with narrower rights,
+      the read-only and write credentials are separated so that a
+      read-only use can never modify anything.
+    </p>
+
+    <h2>7. Data retention and deletion</h2>
+    <p>
+      The archived data lives in the owner's Google Drive and stays there
+      until the owner deletes it. Deleting the Drive folder, or revoking the
+      OAuth grant in the Google account's security settings, removes the
+      tool's access. Revoking the grant is the equivalent of uninstalling
+      the tool.
+    </p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>
+      If the tool's behaviour changes, this policy is updated in the same
+      commit as the change, with a new effective date at the top of the
+      page.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Questions about this policy can be raised through the GitHub repository
+      that hosts this page.
+    </p>
+
+    <footer>
+      <p style="margin:0">
+        companydb · a personal tool · not a commercial product ·
+        last updated 2026-10-31
+      </p>
+    </footer>
+
+  </div>
+</body>
+</html>
